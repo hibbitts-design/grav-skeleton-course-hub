@@ -10,23 +10,23 @@ git:
     archives:
         url: https://github.com/getgrav/grav-plugin-archives
         path: user/plugins/archives
-        branch: master
+        branch: main
     auto-date:
         url: https://github.com/getgrav/grav-plugin-auto-date
         path: user/plugins/auto-date
-        branch: master
+        branch: main
     bootstrapper:
         url: https://github.com/getgrav/grav-plugin-bootstrapper
         path: user/plugins/bootstrapper
-        branch: master
+        branch: main
     email:
         url: https://github.com/getgrav/grav-plugin-email
         path: user/plugins/email
-        branch: master
+        branch: main
     error:
         url: https://github.com/getgrav/grav-plugin-error
         path: user/plugins/error
-        branch: master
+        branch: main
     external_links:
         url: https://github.com/hibbitts-design/grav-plugin-external-links
         path: user/plugins/external_links
@@ -34,19 +34,19 @@ git:
     feed:
         url: https://github.com/getgrav/grav-plugin-feed
         path: user/plugins/feed
-        branch: master
+        branch: main
     flex-objects:
         url: https://github.com/trilbymedia/grav-plugin-flex-objects
         path: user/plugins/flex-objects
-        branch: master
+        branch: main
     form:
         url: https://github.com/getgrav/grav-plugin-form
         path: user/plugins/form
-        branch: master
+        branch: main
     git-sync:
         url: https://github.com/trilbymedia/grav-plugin-git-sync
         path: user/plugins/git-sync
-        branch: master
+        branch: main
     github-markdown-alerts:
         url: https://github.com/trilbymedia/grav-plugin-github-markdown-alerts
         path: user/plugins/github-markdown-alerts
@@ -58,39 +58,39 @@ git:
     image-captions:
         url: https://github.com/trilbymedia/grav-plugin-image-captions
         path: user/plugins/image-captions
-        branch: master
+        branch: main
     license-manager:
         url: https://github.com/getgrav/grav-plugin-license-manager
         path: user/plugins/license-manager
-        branch: master
+        branch: main
     login:
         url: https://github.com/getgrav/grav-plugin-login
         path: user/plugins/login
-        branch: master
+        branch: main
     markdown-notices:
         url: https://github.com/getgrav/grav-plugin-markdown-notices
         path: user/plugins/markdown-notices
-        branch: master
+        branch: main
     page-inject:
         url: https://github.com/getgrav/grav-plugin-page-inject
         path: user/plugins/page-inject
-        branch: master
+        branch: main
     page-toc:
         url: https://github.com/trilbymedia/grav-plugin-page-toc
         path: user/plugins/page-toc
-        branch: master
+        branch: main
     pagination:
         url: https://github.com/getgrav/grav-plugin-pagination
         path: user/plugins/pagination
-        branch: master
+        branch: main
     prism-highlight:
         url: https://github.com/trilbymedia/grav-plugin-prism-highlight
         path: user/plugins/prism-highlight
-        branch: master
+        branch: main
     problems:
         url: https://github.com/getgrav/grav-plugin-problems
         path: user/plugins/problems
-        branch: master
+        branch: main
     twigfeeds:
         url: https://github.com/OleVik/grav-plugin-twigfeeds
         path: user/plugins/twigfeeds
@@ -102,23 +102,23 @@ git:
     shortcode-core:
         url: https://github.com/getgrav/grav-plugin-shortcode-core
         path: user/plugins/shortcode-core
-        branch: master
+        branch: main
     simplesearch:
         url: https://github.com/getgrav/grav-plugin-simplesearch
         path: user/plugins/simplesearch
-        branch: master
+        branch: main
     taxonomylist:
         url: https://github.com/getgrav/grav-plugin-taxonomylist
         path: user/plugins/taxonomylist
-        branch: master
+        branch: main
     youtube:
         url: https://github.com/getgrav/grav-plugin-youtube
         path: user/plugins/youtube
-        branch: master
+        branch: main
     bootstrap4:
         url: https://github.com/trilbymedia/grav-theme-bootstrap4
         path: user/themes/bootstrap4
-        branch: master
+        branch: main
     bootstrap4-open-matter:
         url: https://github.com/hibbitts-design/grav-theme-bootstrap4-open-matter
         path: user/themes/bootstrap4-open-matter
